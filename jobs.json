@@ -1,7 +1,225 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220053,
+      "title": "安全生产管理",
+      "company": "北京环境特性研究所",
+      "brand": "北京环境特性研究所",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232552680805894279",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": "EHS工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "skills": [],
+      "posted_at": "2026-12-22T07:22:59",
+      "first_seen_at": "2026-12-22T19:23:26.833188",
+      "last_seen_at": "2026-12-22T19:24:20.751103"
+    },
+    {
+      "id": 1219682,
+      "title": "安全生产管理",
+      "company": "北京环境特性研究所",
+      "brand": "北京环境特性研究所",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232552680805894279",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": "EHS工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "skills": [],
+      "posted_at": "2026-12-22T07:22:59",
+      "first_seen_at": "2026-12-22T19:07:02.115617",
+      "last_seen_at": "2026-12-22T20:03:12.770263"
+    },
+    {
+      "id": 1220563,
+      "title": "2027-EHS体系专员-北京",
+      "company": "康龙化成（北京）新药技术股份有限公司",
+      "brand": "康龙化成新药技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/a2a66e9a-05c9-4588-a649-a50927a6ed62",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": "EHS工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027-EHS体系专员-北京",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "EHS管理体系",
+        "文件控制",
+        "数据分析",
+        "EHS事故调查",
+        "ISO14001认证",
+        "ISO45001认证",
+        "ISO50001",
+        "安全标准化认证",
+        "管理评审",
+        "内审",
+        "客户/第三方审计",
+        "CAPA制定",
+        "环保管理",
+        "节能管理"
+      ],
+      "posted_at": "2026-12-22T01:21:44",
+      "first_seen_at": "2026-12-22T20:17:52.920829",
+      "last_seen_at": "2026-12-22T20:19:32.119344"
+    },
+    {
+      "id": 1220564,
+      "title": "2027-工业卫生专员-北京",
+      "company": "康龙化成（北京）新药技术股份有限公司",
+      "brand": "康龙化成新药技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/86bb252c-25f2-47e4-855c-46dd96d9d415",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": "EHS工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027-工业卫生专员-北京",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语六级",
+        "英文文献阅读"
+      ],
+      "posted_at": "2026-12-22T01:16:39",
+      "first_seen_at": "2026-12-22T20:17:52.920829",
+      "last_seen_at": "2026-12-22T20:19:35.906303"
+    },
     {
       "id": 1217774,
       "title": "生物质技术岗",
@@ -58,14 +276,14 @@
       ],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:23.181858"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217606,
       "title": "安全环保部-环保管理",
       "company": "中色矿用助剂化工（铁岭）有限公司",
       "brand": "中色矿用助剂化工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
       "company_tags": [
         "listed"
       ],
@@ -108,14 +326,14 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:07.583536"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217605,
       "title": "安全环保部-安全管理",
       "company": "中色矿用助剂化工（铁岭）有限公司",
       "brand": "中色矿用助剂化工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
       "company_tags": [
         "listed"
       ],
@@ -158,14 +376,14 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:09.080378"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217501,
       "title": "安全环保部-环保管理",
       "company": "中色矿用助剂化工（铁岭）有限公司",
       "brand": "中色矿用助剂化工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232412473796331665",
       "status": "open",
@@ -206,14 +424,14 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:15:04.915031",
-      "last_seen_at": "2026-12-21T20:27:12.084991"
+      "last_seen_at": "2026-12-22T19:15:07.170366"
     },
     {
       "id": 1217500,
       "title": "安全环保部-安全管理",
       "company": "中色矿用助剂化工（铁岭）有限公司",
       "brand": "中色矿用助剂化工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232412626116675730",
       "status": "open",
@@ -254,7 +472,101 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:15:04.915031",
-      "last_seen_at": "2026-12-21T20:27:10.475525"
+      "last_seen_at": "2026-12-22T19:15:07.170366"
+    },
+    {
+      "id": 1220072,
+      "title": "化学环保准备岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232437691696810126",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:16.000431"
+    },
+    {
+      "id": 1220021,
+      "title": "化学环保准备岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232437691696810126",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:21:46.044380",
+      "last_seen_at": "2026-12-22T19:23:42.213169"
     },
     {
       "id": 1217710,
@@ -306,62 +618,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:22:13.979718",
-      "last_seen_at": "2026-12-21T19:23:20.260502"
-    },
-    {
-      "id": 1217148,
-      "title": "图古日格金矿-选冶技术岗(J31760)",
-      "company": "中核（内蒙古）图古日格金矿有限公司",
-      "brand": "中核图古日格金矿",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=a7796bc7-991c-4834-9a25-69bcdbc7aa56",
-      "status": "open",
-      "cities": [
-        "巴彦淖尔"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "巴彦淖尔"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "材料化学",
-        "冶金工程",
-        "化学工程与工艺",
-        "矿物加工工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "大学本科及以上学历，矿物加工工程、化学工程与工艺、无机化学、材料化学、冶金工程、矿业工程等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-20T01:16:43",
-      "first_seen_at": "2026-12-20T20:12:51.838653",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1215181,
@@ -416,7 +673,7 @@
       ],
       "posted_at": "2026-12-18T07:02:30",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215774,
@@ -472,7 +729,7 @@
       "skills": [],
       "posted_at": "2026-12-18T05:49:58",
       "first_seen_at": "2026-12-18T19:53:16.320408",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1215362,
@@ -519,7 +776,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1213664,
@@ -571,7 +828,7 @@
       "skills": [],
       "posted_at": "2026-12-17T01:30:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213619,
@@ -623,7 +880,7 @@
       "skills": [],
       "posted_at": "2026-12-17T01:30:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1214048,
@@ -684,7 +941,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1213658,
@@ -744,7 +1001,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213614,
@@ -804,7 +1061,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211478,
@@ -860,7 +1117,7 @@
       ],
       "posted_at": "2026-12-16T08:09:34",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1211435,
@@ -916,7 +1173,7 @@
       ],
       "posted_at": "2026-12-16T08:09:34",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211466,
@@ -968,7 +1225,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1210475,
@@ -1016,7 +1273,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1210474,
@@ -1064,7 +1321,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1210473,
@@ -1121,7 +1378,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1210471,
@@ -1173,7 +1430,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1210450,
@@ -1227,7 +1484,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1209362,
@@ -1282,7 +1539,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:31.002339",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1209361,
@@ -1332,7 +1589,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:31.002339",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1209060,
@@ -1384,7 +1641,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:22:56.607161",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1209054,
@@ -1434,7 +1691,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:22:56.607161",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1209053,
@@ -1483,7 +1740,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:22:56.607161",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1206862,
@@ -1532,7 +1789,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:25:13.844280",
-      "last_seen_at": "2026-12-21T19:25:16.254882"
+      "last_seen_at": "2026-12-22T19:25:17.041771"
     },
     {
       "id": 1206654,
@@ -1582,14 +1839,14 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:20:12.211741",
-      "last_seen_at": "2026-12-21T19:20:28.424455"
+      "last_seen_at": "2026-12-22T19:20:44.781968"
     },
     {
       "id": 1205336,
       "title": "新能源三电安全环保管理",
       "company": "北汽福田汽车股份有限公司",
       "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mNZc413GN23PAMTQ2ZJEMV.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4zn2rr4eeiXl4owOq73JfT5j.png",
       "company_tags": [
         "listed"
       ],
@@ -1645,7 +1902,7 @@
       ],
       "posted_at": "2026-12-11T02:18:26",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1205330,
@@ -1694,14 +1951,14 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1204427,
       "title": "消防战训助理",
       "company": "广东省机场管理集团有限公司揭阳潮汕机场公司",
       "brand": "广东省机场管理集团有限公司揭阳潮汕机场公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lAozV3ab1zv4uKue64yd2yH.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1L6N1d3HuAVb2higre2G2IgA.png",
       "company_tags": [],
       "url": "https://gaazp.gdairport.com:10443/web/position?hiretype=school&id=3a896bb691a5416395097cb9fcba9ece",
       "status": "open",
@@ -1753,7 +2010,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:43:50.946488",
-      "last_seen_at": "2026-12-21T20:48:23.064834"
+      "last_seen_at": "2026-12-22T20:50:24.411047"
     },
     {
       "id": 1204250,
@@ -1810,7 +2067,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:30:02.600329",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1204207,
@@ -1869,14 +2126,14 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:28:28.725375",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1203670,
       "title": "管培生（新能源）(J33021)",
       "company": "中开新能控股（深圳）有限公司",
       "brand": "中开新能控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kAymq3PDnRp2JEBslDDGvg.png",
       "company_tags": [
         "soe"
       ],
@@ -1922,14 +2179,14 @@
       ],
       "posted_at": "2026-12-10T02:28:53",
       "first_seen_at": "2026-12-11T14:45:57.846244",
-      "last_seen_at": "2026-12-21T20:18:16.771138"
+      "last_seen_at": "2026-12-22T20:33:07.075305"
     },
     {
       "id": 1202062,
       "title": "资源设计工程师",
       "company": "运达股份",
       "brand": "运达股份",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mhdfx2n4mNH2FMH7G1Ajbot.png",
       "company_tags": [
         "listed"
       ],
@@ -1980,7 +2237,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:40:51.815474",
-      "last_seen_at": "2026-12-21T20:21:15.745123"
+      "last_seen_at": "2026-12-22T20:38:22.897507"
     },
     {
       "id": 1201296,
@@ -2041,7 +2298,7 @@
       ],
       "posted_at": "2026-12-09T11:27:51",
       "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1199476,
@@ -2100,7 +2357,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:35:04.318054",
-      "last_seen_at": "2026-12-21T19:25:16.254882"
+      "last_seen_at": "2026-12-22T19:25:17.041771"
     },
     {
       "id": 1200808,
@@ -2160,7 +2417,7 @@
       ],
       "posted_at": "2026-12-08T06:17:57",
       "first_seen_at": "2026-12-09T21:04:57.290131",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1198143,
@@ -2211,7 +2468,7 @@
       ],
       "posted_at": "2026-12-08T04:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1197250,
@@ -2255,7 +2512,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:40:54.178476",
-      "last_seen_at": "2026-12-21T19:27:08.055185"
+      "last_seen_at": "2026-12-22T19:27:08.204471"
     },
     {
       "id": 1197052,
@@ -2323,7 +2580,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1197050,
@@ -2376,7 +2633,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1197049,
@@ -2429,7 +2686,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1196985,
@@ -2497,7 +2754,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1196983,
@@ -2550,7 +2807,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1197672,
@@ -2606,14 +2863,14 @@
       "skills": [],
       "posted_at": "2026-12-07T10:02:54",
       "first_seen_at": "2026-12-08T20:13:53.467972",
-      "last_seen_at": "2026-12-21T21:40:23.758482"
+      "last_seen_at": "2026-12-22T21:34:22.165984"
     },
     {
       "id": 1196057,
       "title": "消防应急岗",
       "company": "酒泉钢铁（集团）有限责任公司",
       "brand": "酒泉钢铁",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2734fK2XVHsT14mQ6x4xdekO.png",
       "company_tags": [
         "soe"
       ],
@@ -2658,7 +2915,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:23:21",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1194817,
@@ -2715,7 +2972,7 @@
       ],
       "posted_at": "2026-12-07T01:01:06",
       "first_seen_at": "2026-12-07T19:31:50.940634",
-      "last_seen_at": "2026-12-21T19:22:48.073359"
+      "last_seen_at": "2026-12-22T19:22:49.455484"
     },
     {
       "id": 1194399,
@@ -2773,7 +3030,7 @@
       ],
       "posted_at": "2026-12-07T01:01:06",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-21T19:07:59.413136"
+      "last_seen_at": "2026-12-22T19:08:16.549066"
     },
     {
       "id": 1194290,
@@ -2831,7 +3088,7 @@
       ],
       "posted_at": "2026-12-07T01:01:06",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-21T19:05:08.707749"
+      "last_seen_at": "2026-12-22T19:04:38.184581"
     },
     {
       "id": 1194818,
@@ -2889,7 +3146,7 @@
       ],
       "posted_at": "2026-12-07T01:00:32",
       "first_seen_at": "2026-12-07T19:31:50.940634",
-      "last_seen_at": "2026-12-21T19:22:48.073359"
+      "last_seen_at": "2026-12-22T19:22:49.455484"
     },
     {
       "id": 1194400,
@@ -2948,7 +3205,7 @@
       ],
       "posted_at": "2026-12-07T01:00:32",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-21T19:07:59.413136"
+      "last_seen_at": "2026-12-22T19:08:16.549066"
     },
     {
       "id": 1194690,
@@ -3047,7 +3304,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:56.024745",
-      "last_seen_at": "2026-12-21T19:20:35.120625"
+      "last_seen_at": "2026-12-22T19:20:51.597002"
     },
     {
       "id": 1194654,
@@ -3103,7 +3360,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1194609,
@@ -3201,7 +3458,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:25:52.431460",
-      "last_seen_at": "2026-12-21T19:19:05.644623"
+      "last_seen_at": "2026-12-22T19:19:08.957721"
     },
     {
       "id": 1194391,
@@ -3258,7 +3515,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-21T19:07:59.413136"
+      "last_seen_at": "2026-12-22T19:08:16.549066"
     },
     {
       "id": 1194278,
@@ -3315,7 +3572,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-21T19:05:08.707749"
+      "last_seen_at": "2026-12-22T19:04:38.184581"
     },
     {
       "id": 1195638,
@@ -3371,14 +3628,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-07T20:42:58.335707",
-      "last_seen_at": "2026-12-21T20:36:48.237239"
+      "last_seen_at": "2026-12-22T20:40:22.968229"
     },
     {
       "id": 1185651,
       "title": "智能低碳开采研究室开发人员（力学、机械、自动化专业）",
       "company": "中煤科工集团沈阳设计研究院有限公司",
       "brand": "中煤科工集团沈阳设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -3440,14 +3697,14 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1185639,
       "title": "地下水科学与工程设计师",
       "company": "中煤科工集团沈阳设计研究院有限公司",
       "brand": "中煤科工集团沈阳设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -3499,14 +3756,14 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1185635,
       "title": "露天矿智能化研发人员（采矿专业）",
       "company": "中煤科工集团沈阳设计研究院有限公司",
       "brand": "中煤科工集团沈阳设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -3553,14 +3810,14 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1185634,
       "title": "露天矿智能化研发人员（岩土专业）",
       "company": "中煤科工集团沈阳设计研究院有限公司",
       "brand": "中煤科工集团沈阳设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -3605,14 +3862,14 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1185630,
       "title": "工程勘察师",
       "company": "中煤科工集团沈阳设计研究院有限公司",
       "brand": "中煤科工集团沈阳设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -3666,7 +3923,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1184519,
@@ -3720,7 +3977,7 @@
       ],
       "posted_at": "2026-12-03T02:07:10",
       "first_seen_at": "2026-12-03T16:10:30.394410",
-      "last_seen_at": "2026-12-21T19:06:53.378414"
+      "last_seen_at": "2026-12-22T19:06:36.744492"
     },
     {
       "id": 1188101,
@@ -3775,7 +4032,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1185676,
@@ -3828,7 +4085,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1184510,
@@ -3882,7 +4139,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:10:21.984254",
-      "last_seen_at": "2026-12-21T19:07:11.216231"
+      "last_seen_at": "2026-12-22T19:07:50.548052"
     },
     {
       "id": 1189036,
@@ -3939,7 +4196,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1184891,
@@ -3998,7 +4255,7 @@
       ],
       "posted_at": "2026-12-02T03:27:32",
       "first_seen_at": "2026-12-03T16:14:59.237733",
-      "last_seen_at": "2026-12-21T19:11:30.698331"
+      "last_seen_at": "2026-12-22T19:11:32.526366"
     },
     {
       "id": 1184776,
@@ -4057,7 +4314,7 @@
       ],
       "posted_at": "2026-12-02T03:27:32",
       "first_seen_at": "2026-12-03T16:12:31.092251",
-      "last_seen_at": "2026-12-21T19:09:52.175435"
+      "last_seen_at": "2026-12-22T19:09:48.947943"
     },
     {
       "id": 1184724,
@@ -4116,7 +4373,7 @@
       ],
       "posted_at": "2026-12-02T03:27:32",
       "first_seen_at": "2026-12-03T16:11:39.988298",
-      "last_seen_at": "2026-12-21T19:09:43.814483"
+      "last_seen_at": "2026-12-22T19:09:39.553546"
     },
     {
       "id": 1184672,
@@ -4175,7 +4432,7 @@
       ],
       "posted_at": "2026-12-02T03:27:32",
       "first_seen_at": "2026-12-03T16:11:23.983318",
-      "last_seen_at": "2026-12-21T19:09:34.143326"
+      "last_seen_at": "2026-12-22T19:09:29.968985"
     },
     {
       "id": 1188534,
@@ -4226,7 +4483,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1186685,
@@ -4295,7 +4552,7 @@
       ],
       "posted_at": "2026-12-01T08:16:00",
       "first_seen_at": "2026-12-03T16:59:59.250486",
-      "last_seen_at": "2026-12-21T19:06:09.639943"
+      "last_seen_at": "2026-12-22T19:06:21.222158"
     },
     {
       "id": 1186779,
@@ -4352,7 +4609,7 @@
       ],
       "posted_at": "2026-12-01T07:04:18",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1195828,
@@ -4407,14 +4664,14 @@
       ],
       "posted_at": "2026-12-01T06:55:23",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1189798,
       "title": "热动工程师（2027衢州校招）",
       "company": "巨化集团",
       "brand": "巨化集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3JPmA63spzBWbCemU4CnDhE.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2CZDCC2cxeqh2pLXoq1Qu2tW.png",
       "company_tags": [
         "listed"
       ],
@@ -4464,14 +4721,14 @@
       ],
       "posted_at": "2026-12-01T06:05:15",
       "first_seen_at": "2026-12-03T18:22:46.060184",
-      "last_seen_at": "2026-12-21T21:45:08.962792"
+      "last_seen_at": "2026-12-22T21:38:36.410678"
     },
     {
       "id": 1189105,
       "title": "2027-EHS工艺安全管理专员（PSM）-西安",
       "company": "康龙化成（西安）科技发展有限公司",
       "brand": "康龙化成科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -4529,7 +4786,7 @@
       ],
       "posted_at": "2026-12-01T03:52:44",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1188262,
@@ -4587,14 +4844,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1185791,
       "title": "矿物加工工程师",
       "company": "中煤科工集团北京华宇工程有限公司",
       "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -4650,14 +4907,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1184119,
       "title": "矿物加工工程师",
       "company": "中煤科工集团北京华宇工程有限公司",
       "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "soe"
       ],
@@ -4713,14 +4970,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-21T19:05:46.353096"
+      "last_seen_at": "2026-12-22T19:05:10.775080"
     },
     {
       "id": 1183027,
       "title": "运维服务岗位（公司本部）",
       "company": "哈尔滨电机厂有限责任公司",
       "brand": "哈尔滨电机厂",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YxutnyjSIJ2vSRq0pP3Ey.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1v3bng17mmTDuxEyE41ATmY.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229350477391728625",
       "status": "open",
@@ -4773,7 +5030,7 @@
       ],
       "posted_at": "2026-11-30T13:12:03",
       "first_seen_at": "2026-11-30T21:29:20.134477",
-      "last_seen_at": "2026-12-21T19:13:37.649749"
+      "last_seen_at": "2026-12-22T19:13:33.592056"
     },
     {
       "id": 1179406,
@@ -4830,7 +5087,7 @@
       ],
       "posted_at": "2026-11-28T16:55:00",
       "first_seen_at": "2026-11-28T19:21:49.210000",
-      "last_seen_at": "2026-12-13T19:15:10.466501"
+      "last_seen_at": "2026-12-22T19:01:40.439169"
     },
     {
       "id": 1178959,
@@ -4891,7 +5148,7 @@
       ],
       "posted_at": "2026-11-27T13:45:47",
       "first_seen_at": "2026-11-27T22:02:16.004393",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1178923,
@@ -4952,7 +5209,7 @@
       ],
       "posted_at": "2026-11-27T10:06:22",
       "first_seen_at": "2026-11-27T22:00:47.893849",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     },
     {
       "id": 1178924,
@@ -5004,7 +5261,7 @@
       "skills": [],
       "posted_at": "2026-11-27T10:02:11",
       "first_seen_at": "2026-11-27T22:00:47.893849",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     },
     {
       "id": 1178916,
@@ -5076,7 +5333,7 @@
       ],
       "posted_at": "2026-11-27T10:02:11",
       "first_seen_at": "2026-11-27T22:00:44.502516",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1178925,
@@ -5130,7 +5387,7 @@
       "skills": [],
       "posted_at": "2026-11-27T09:30:01",
       "first_seen_at": "2026-11-27T22:00:47.893849",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     },
     {
       "id": 1178917,
@@ -5184,14 +5441,14 @@
       "skills": [],
       "posted_at": "2026-11-27T09:30:01",
       "first_seen_at": "2026-11-27T22:00:44.502516",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1178593,
       "title": "EHS培训生-东莞-寮步(老厂)",
       "company": "当纳利（中国）投资有限公司",
       "brand": "当纳利投资",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vFdKB2U56141ayFqp4pofiG.png",
       "company_tags": [],
       "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8001816&jobid=173763175",
       "status": "open",
@@ -5291,7 +5548,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-21T19:46:40.826524"
+      "last_seen_at": "2026-12-22T20:53:17.402138"
     },
     {
       "id": 1175619,
@@ -5349,14 +5606,14 @@
       ],
       "posted_at": "2026-11-26T15:26:43",
       "first_seen_at": "2026-11-26T21:09:03.539131",
-      "last_seen_at": "2026-12-21T19:01:07.403764"
+      "last_seen_at": "2026-12-22T19:01:09.974758"
     },
     {
       "id": 1175308,
       "title": "安全环保员",
       "company": "中国航发中传机械有限公司",
       "brand": "中国航发中传机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -5409,7 +5666,7 @@
       ],
       "posted_at": "2026-11-26T15:26:43",
       "first_seen_at": "2026-11-26T20:36:55.663444",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1175560,
@@ -5468,14 +5725,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:05:15.651457",
-      "last_seen_at": "2026-12-21T19:09:34.143326"
+      "last_seen_at": "2026-12-22T19:09:29.968985"
     },
     {
       "id": 1175304,
       "title": "采矿设计师（岩石力学方向）",
       "company": "金建工程设计有限公司",
       "brand": "金建工程设计",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -5523,7 +5780,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:36:55.663444",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1173207,
@@ -5577,7 +5834,7 @@
       ],
       "posted_at": "2026-11-25T19:10:07",
       "first_seen_at": "2026-11-25T22:18:44.370645",
-      "last_seen_at": "2026-12-21T22:36:43.579681"
+      "last_seen_at": "2026-12-22T22:36:30.402590"
     },
     {
       "id": 1172435,
@@ -5631,14 +5888,14 @@
       ],
       "posted_at": "2026-11-25T17:13:52",
       "first_seen_at": "2026-11-25T20:52:01.257379",
-      "last_seen_at": "2026-12-21T19:05:46.353096"
+      "last_seen_at": "2026-12-22T19:05:10.775080"
     },
     {
       "id": 1172141,
       "title": "采矿工程师（深井方向）",
       "company": "中煤科工集团南京设计研究院有限公司",
       "brand": "中煤科工集团南京设计研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -5685,7 +5942,7 @@
       ],
       "posted_at": "2026-11-25T17:13:52",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1172897,
@@ -5740,7 +5997,7 @@
       "skills": [],
       "posted_at": "2026-11-25T11:04:29",
       "first_seen_at": "2026-11-25T21:31:45.632853",
-      "last_seen_at": "2026-12-21T19:23:09.196940"
+      "last_seen_at": "2026-12-22T19:23:11.239486"
     },
     {
       "id": 1172886,
@@ -5790,14 +6047,14 @@
       ],
       "posted_at": "2026-11-25T10:28:27",
       "first_seen_at": "2026-11-25T21:30:19.220743",
-      "last_seen_at": "2026-12-21T20:03:22.818492"
+      "last_seen_at": "2026-12-22T20:01:33.217130"
     },
     {
       "id": 1173227,
       "title": "安全管培生(J19304)",
       "company": "新奥集团",
       "brand": "新奥集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SNwmHsX9M44vZ1c81O2Tl3.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AdKE3HPaIO1gA9G62sMUqe.png",
       "company_tags": [],
       "url": "https://enn.zhiye.com/campus/detail?jobAdId=10b87c26-1ebb-41a1-a76b-90308a48c961",
       "status": "open",
@@ -5849,7 +6106,7 @@
       ],
       "posted_at": "2026-11-25T08:54:25",
       "first_seen_at": "2026-11-25T22:20:35.681117",
-      "last_seen_at": "2026-12-21T21:00:29.929994"
+      "last_seen_at": "2026-12-22T21:10:29.479686"
     },
     {
       "id": 1172431,
@@ -5899,7 +6156,7 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:52:01.257379",
-      "last_seen_at": "2026-12-21T19:05:46.353096"
+      "last_seen_at": "2026-12-22T19:05:10.775080"
     },
     {
       "id": 1172427,
@@ -5949,14 +6206,14 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:52:01.257379",
-      "last_seen_at": "2026-12-21T19:05:46.353096"
+      "last_seen_at": "2026-12-22T19:05:10.775080"
     },
     {
       "id": 1172137,
       "title": "采矿工程师（咨询设计）",
       "company": "中煤科工集团南京设计研究院有限公司",
       "brand": "中煤科工集团南京设计研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -5999,7 +6256,7 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1168554,
@@ -6056,7 +6313,7 @@
       ],
       "posted_at": "2026-11-24T14:18:07",
       "first_seen_at": "2026-11-24T20:29:42.571240",
-      "last_seen_at": "2026-12-21T21:55:16.963245"
+      "last_seen_at": "2026-12-22T19:11:09.872932"
     },
     {
       "id": 1169415,
@@ -6113,7 +6370,7 @@
       ],
       "posted_at": "2026-11-24T13:14:08",
       "first_seen_at": "2026-11-24T22:03:46.501715",
-      "last_seen_at": "2026-12-21T22:06:22.355599"
+      "last_seen_at": "2026-12-22T22:04:39.284739"
     },
     {
       "id": 1169432,
@@ -6173,167 +6430,7 @@
       ],
       "posted_at": "2026-11-24T11:09:31.457715",
       "first_seen_at": "2026-11-24T22:05:02.523156",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
-    },
-    {
-      "id": 1165598,
-      "title": "水文气象工程师-河南院",
-      "company": "中国电建集团华中电力设计研究院有限公司",
-      "brand": "中国电建",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=218607245309509648",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": "水利工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "大气科学",
-        "应用气象学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "大气科学、应用气象学、水文学及水资源等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T21:26:01.995796",
-      "last_seen_at": "2026-12-21T19:20:28.424455"
-    },
-    {
-      "id": 1165597,
-      "title": "物探工程师-河南院",
-      "company": "中国电建集团华中电力设计研究院有限公司",
-      "brand": "中国电建",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=218607246349697040",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": "地质工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "地球物理学",
-        "勘查技术与工程",
-        "资源勘查工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "勘查技术与工程、资源勘查工程、地球物理学、地球探测与信息技术等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T21:26:01.995796",
-      "last_seen_at": "2026-12-21T19:20:28.424455"
-    },
-    {
-      "id": 1162644,
-      "title": "环保管家",
-      "company": "江西省政大检测有限公司",
-      "brand": "江西省政大检测",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256606012312734",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "环保",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "应用化学",
-        "机械工程",
-        "化工与制药类",
-        "环境工程",
-        "食品安全与检测"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科 化学分析、环境工程、应用化学、机械工程类、食品安全、化工类",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 10000,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     }
   ]
 }
