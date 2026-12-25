@@ -1,8 +1,8 @@
 # 2027 能源环保校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的能源环保方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **113** 个，每天自动更新。
+最近 30 天企业官网新发布的能源环保方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **105** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>113</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">锦鲤求职 · 能源环保校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>105</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">锦鲤求职 · 能源环保校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">
@@ -30,13 +30,16 @@
 
 ## 目录
 
-- [能源/地质](#能源地质)（71）
-- [环保](#环保)（42）
+- [能源/地质](#能源地质)（69）
+- [环保](#环保)（36）
 
 ## 能源/地质
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **时创能源** | **[电池研发工程师](https://jinliqiuzhi.com/jobs/1225206.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 常州 | 2026-12-24 | — |
+| **湖南黄金洞矿业** | **[采矿技术员](https://jinliqiuzhi.com/jobs/1224852.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 岳阳 | 2026-12-24 | — |
+| **国家电投集团科学技术研究院** | **[先进核能技术研究所核能材料辐照方向博士后](https://jinliqiuzhi.com/jobs/1223910.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 北京 | 2026-12-24 | — |
 | **电投生物质能源** | **[运行岗](https://jinliqiuzhi.com/jobs/1222016.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 吉林、长春 | 2026-12-23 | — |
 | **中国联合重型燃气轮机技术** | **[燃烧试验技术](https://jinliqiuzhi.com/jobs/1221871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 上海 | 2026-12-23 | — |
 | **电投生物质能源** | **[生物质技术岗](https://jinliqiuzhi.com/jobs/1217774.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 吉林、长春 | 2026-12-21 | — |
@@ -103,11 +106,6 @@
 | ↳ | **[中核江西矿业-矿山技术管理岗(J31614)](https://jinliqiuzhi.com/jobs/1178917.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 抚州 | 2026-11-27 | — |
 | **中国东方电气集团** | **[风电叶片技术（复合材料方向）](https://jinliqiuzhi.com/jobs/1175560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 成都 | 2026-11-26 | — |
 | **金建工程设计** | **[采矿设计师（岩石力学方向）](https://jinliqiuzhi.com/jobs/1175304.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 烟台 | 2026-11-26 | — |
-| **中煤科工集团南京设计研究院** | **[采矿工程师（深井方向）](https://jinliqiuzhi.com/jobs/1172435.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 南京 | 2026-11-26 | — |
-| ↳ | **[采矿工程师（深井方向）](https://jinliqiuzhi.com/jobs/1172141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 南京 | 2026-11-26 | — |
-| ↳ | **[采矿工程师（咨询设计）](https://jinliqiuzhi.com/jobs/1172431.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 鄂尔多斯 | 2026-11-25 | — |
-| ↳ | **[采矿工程师（咨询设计）](https://jinliqiuzhi.com/jobs/1172427.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 南京 | 2026-11-25 | — |
-| ↳ | **[采矿工程师（咨询设计）](https://jinliqiuzhi.com/jobs/1172137.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 鄂尔多斯 | 2026-11-25 | — |
 
 ## 环保
 
@@ -130,8 +128,6 @@
 | ↳ | **[放射卫生评价与监测岗(J10696)](https://jinliqiuzhi.com/jobs/1211435.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 上海 | 2026-12-16 | — |
 | **北汽集团** | **[新能源三电安全环保管理](https://jinliqiuzhi.com/jobs/1205336.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 潍坊 | 2026-12-11 | — |
 | **广东省机场管理集团有限公司揭阳潮汕机场公司** | **[消防战训助理](https://jinliqiuzhi.com/jobs/1204427.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 揭阳 | 2026-12-11 | — |
-| **国家电投集团江西电力** | **[海洋生态环保类岗位](https://jinliqiuzhi.com/jobs/1204250.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 汕头 | 2026-12-11 | — |
-| ↳ | **[海洋生态环保类岗位](https://jinliqiuzhi.com/jobs/1204207.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 汕头 | 2026-12-11 | — |
 | **零跑汽车** | **[校招-EHS助理工程师(J18591)](https://jinliqiuzhi.com/jobs/1201296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 金华 | 2026-12-09 | — |
 | **信达生物** | **[EHS助理工程师（应届生）(J33181)](https://jinliqiuzhi.com/jobs/1197672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 杭州 | 2026-12-07 | — |
 | **酒泉钢铁** | **[消防应急岗](https://jinliqiuzhi.com/jobs/1196057.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 嘉峪关 | 2026-12-07 | — |
@@ -151,10 +147,6 @@
 | **中国重汽集团柳州运力专用汽车** | **[安全环保岗（柳州运力）](https://jinliqiuzhi.com/jobs/1177415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 柳州 | 2026-11-27 | — |
 | **中国航发中传机械** | **[安全环保员](https://jinliqiuzhi.com/jobs/1175619.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 长沙 | 2026-11-26 | — |
 | ↳ | **[安全环保员](https://jinliqiuzhi.com/jobs/1175308.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 长沙 | 2026-11-26 | — |
-| **扬子江药业集团江苏龙凤堂中药** | **[SHE专员(J25399)](https://jinliqiuzhi.com/jobs/1173207.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 泰州 | 2026-11-26 | — |
-| **新疆兵团勘测设计院集团** | **[环保工程师](https://jinliqiuzhi.com/jobs/1172897.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 乌鲁木齐 | 2026-11-25 | — |
-| **移远通信** | **[27届校招-EHS专员](https://jinliqiuzhi.com/jobs/1172886.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | — | 2026-11-25 | — |
-| **新奥集团** | **[安全管培生(J19304)](https://jinliqiuzhi.com/jobs/1173227.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 蚌埠 | 2026-11-25 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
