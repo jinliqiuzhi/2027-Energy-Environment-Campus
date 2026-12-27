@@ -1,8 +1,8 @@
 # 2027 能源环保校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的能源环保方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **100** 个，每天自动更新。
+最近 30 天企业官网新发布的能源环保方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **92** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>100</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">锦鲤求职 · 能源环保校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>92</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">锦鲤求职 · 能源环保校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [能源/地质](#能源地质)（65）
-- [环保](#环保)（35）
+- [能源/地质](#能源地质)（62）
+- [环保](#环保)（30）
 
 ## 能源/地质
 
@@ -99,9 +99,6 @@
 | **中煤科工集团北京华宇工程** | **[矿物加工工程师](https://jinliqiuzhi.com/jobs/1185791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 北京、天津、西安 | 2026-12-01 | — |
 | ↳ | **[矿物加工工程师](https://jinliqiuzhi.com/jobs/1184119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 北京、天津、西安 | 2026-12-01 | — |
 | **哈尔滨电机厂** | **[运维服务岗位（公司本部）](https://jinliqiuzhi.com/jobs/1183027.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 哈尔滨 | 2026-11-30 | — |
-| **中核江西矿业** | **[中核江西矿业-天然铀开发岗(J31616)](https://jinliqiuzhi.com/jobs/1178923.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 赣州 | 2026-11-27 | — |
-| ↳ | **[中核江西矿业-矿山技术管理岗(J31614)](https://jinliqiuzhi.com/jobs/1178925.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 抚州 | 2026-11-27 | — |
-| ↳ | **[中核江西矿业-矿山技术管理岗(J31614)](https://jinliqiuzhi.com/jobs/1178917.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 抚州 | 2026-11-27 | — |
 
 ## 环保
 
@@ -137,11 +134,6 @@
 | **恒力石化** | **[污水操作员](https://jinliqiuzhi.com/jobs/1195828.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 大连 | 2026-12-01 | — |
 | **康龙化成科技发展** | **[2027-EHS工艺安全管理专员（PSM）-西安](https://jinliqiuzhi.com/jobs/1189105.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 西安 | 2026-12-01 | — |
 | **四川长虹格润环保科技** | **[EHS专员](https://jinliqiuzhi.com/jobs/1179406.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 成都 | 2026-11-29 | — |
-| **零跑汽车** | **[校招-EHS助理工程师(J18543)](https://jinliqiuzhi.com/jobs/1178959.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 金华 | 2026-11-27 | — |
-| **中核江西矿业** | **[中核江西矿业-技能操作岗(J31615)](https://jinliqiuzhi.com/jobs/1178924.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 抚州 | 2026-11-27 | — |
-| ↳ | **[中核江西矿业-技能操作岗(J31615)](https://jinliqiuzhi.com/jobs/1178916.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 抚州 | 2026-11-27 | — |
-| **当纳利投资** | **[EHS培训生-东莞-寮步(老厂)](https://jinliqiuzhi.com/jobs/1178593.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 东莞 | 2026-11-27 | — |
-| **中国重汽集团柳州运力专用汽车** | **[安全环保岗（柳州运力）](https://jinliqiuzhi.com/jobs/1177415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 柳州 | 2026-11-27 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
