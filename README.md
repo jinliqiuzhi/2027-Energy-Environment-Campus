@@ -1,8 +1,8 @@
 # 2027 能源环保校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的能源环保方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **89** 个，每天自动更新。
+最近 30 天企业官网新发布的能源环保方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **82** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>89</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">锦鲤求职 · 能源环保校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>82</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">锦鲤求职 · 能源环保校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/energy.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_energy-environment_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [能源/地质](#能源地质)（61）
-- [环保](#环保)（28）
+- [能源/地质](#能源地质)（55）
+- [环保](#环保)（27）
 
 ## 能源/地质
 
@@ -92,12 +92,6 @@
 | **雅砻江清洁能源** | **[电力生产岗（二滩建设-2027届校招）](https://jinliqiuzhi.com/jobs/1194609.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 凉山彝族自治州、甘孜藏族自治州、攀枝花 | 2026-12-07 | — |
 | **中国能建** | **[智控中心值班岗](https://jinliqiuzhi.com/jobs/1194391.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 南宁 | 2026-12-07 | — |
 | ↳ | **[智控中心值班岗](https://jinliqiuzhi.com/jobs/1194278.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 南宁 | 2026-12-07 | — |
-| **三峰环境** | **[巡检员](https://jinliqiuzhi.com/jobs/1195638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 重庆 | 2026-12-04 | — |
-| **中煤科工集团沈阳设计研究院** | **[智能低碳开采研究室开发人员（力学、机械、自动化专业）](https://jinliqiuzhi.com/jobs/1185651.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 沈阳 | 2026-12-03 | — |
-| ↳ | **[地下水科学与工程设计师](https://jinliqiuzhi.com/jobs/1185639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 沈阳 | 2026-12-03 | — |
-| ↳ | **[露天矿智能化研发人员（采矿专业）](https://jinliqiuzhi.com/jobs/1185635.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 沈阳 | 2026-12-03 | — |
-| ↳ | **[露天矿智能化研发人员（岩土专业）](https://jinliqiuzhi.com/jobs/1185634.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 沈阳 | 2026-12-03 | — |
-| ↳ | **[工程勘察师](https://jinliqiuzhi.com/jobs/1185630.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E8%83%BD%E6%BA%90%2F%E5%9C%B0%E8%B4%A8)** | 沈阳 | 2026-12-03 | — |
 
 ## 环保
 
@@ -130,7 +124,6 @@
 | **零跑汽车** | **[校招-EHS助理工程师(J18591)](https://jinliqiuzhi.com/jobs/1201296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 金华 | 2026-12-09 | — |
 | **象山风电** | **[安全监察岗](https://jinliqiuzhi.com/jobs/1199103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 宁波 | 2026-12-09 | — |
 | **信达生物** | **[EHS助理工程师（应届生）(J33181)](https://jinliqiuzhi.com/jobs/1197672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 杭州 | 2026-12-07 | — |
-| **沪东重机** | **[安环管理【Base江苏省镇江市】](https://jinliqiuzhi.com/jobs/1184519.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_energy-environment_campus&utm_content=%E7%8E%AF%E4%BF%9D)** | 镇江 | 2026-12-03 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
